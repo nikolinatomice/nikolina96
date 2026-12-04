@@ -1,10 +1,11 @@
-## Hi there 👋
+# Hi, I'm Nikolina 👋
 
-I'm Nikolina, an AI Research Scientist working at the intersection of computer vision, deep learning, and generative AI.
+I'm an **AI Research Scientist** working at the intersection of **computer vision, deep learning, and generative AI**, with a focus on developing, evaluating, and deploying machine learning models.
 
-- 🔭 Currently developing deep learning models for **Computer Vision**.
-- 🤖 Background in **Robotics** and **Biomedical Engineering**.
-- 🧬 Previously developed **Generative AI** approaches for medical imaging, including synthetic data generation.
-- 🧠 Interested in generative models,, foundational models, and representation learning.
-- 💻 Exploring new ideas and building projects at the intersection of research and real-world applications.
+- 🔬 Currently developing deep learning models for **computer vision**, including fingerprint recognition, feature representation learning, and instance segmentation.
+- 🧬 Previously worked on **generative AI for medical imaging**, including synthetic data generation and evaluating its impact on downstream model performance.
+- ⚙️ Experienced in end-to-end ML research: experimental design, model development, systematic evaluation, optimization, and deployment.
+- 💻 Building ML systems with **Python, PyTorch, C++, and ONNX**, with interests in model compression, knowledge distillation, and efficient inference.
+- 🧠 Interested in **foundation models, generative models, representation learning, and scalable AI systems**.
 
+With a background in **Robotics and Biomedical Engineering**, I enjoy translating research ideas into practical machine learning solutions.
